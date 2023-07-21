@@ -1427,6 +1427,323 @@ var request = new FlexMessage()
     }
 };
 ```
+## Transit
+```csharp
+var request = new FlexMessage()
+{
+    AltText = "flex transit message",
+    Contents = new Bubble()
+    {
+        Size = BubbleSizeType.Mega,
+        Header = new BoxComponent()
+        {
+            Layout = BoxLayoutType.Vertical,
+            Contents = new List<IComponent>()
+            {
+                new BoxComponent()
+                {
+                    Layout = BoxLayoutType.Vertical,
+                    Contents = new List<IComponent>()
+                    {
+                        new TextComponent()
+                        {
+                            Text = "FROM",
+                            Color = "#ffffff66",
+                            Size = "sm"
+                        },
+                        new TextComponent()
+                        {
+                            Text = "Akihabara",
+                            Color = "#ffffff",
+                            Size = "xl",
+                            Flex = 4,
+                            Weight = WeightType.Bold
+                        }
+                    }
+                },
+                new BoxComponent()
+                {
+                    Layout = BoxLayoutType.Vertical,
+                    Contents = new List<IComponent>()
+                    {
+                        new TextComponent()
+                        {
+                            Text = "TO",
+                            Color = "#ffffff66",
+                            Size = "sm"
+                        },
+                        new TextComponent()
+                        {
+                            Text = "Shinjuku",
+                            Color = "#ffffff",
+                            Size = "xl",
+                            Flex = 4,
+                            Weight = WeightType.Bold
+                        }
+                    }
+                }
+            },
+            PaddingAll = "20px",
+            BackgroundColor = "#0367D3",
+            Spacing = "md",
+            Height = "154px",
+            PaddingTop = "22px"
+        },
+        Body = new BoxComponent()
+        {
+            Layout = BoxLayoutType.Vertical,
+            Contents = new List<IComponent>()
+            {
+                new TextComponent()
+                {
+                    Text = "Total: 1 hour",
+                    Color = "#b7b7b7",
+                    Size = "xs"
+                },
+                new BoxComponent()
+                {
+                    Layout = BoxLayoutType.Horizontal,
+                    Contents = new List<IComponent>()
+                    {
+                        new TextComponent()
+                        {
+                            Text = "20:30",
+                            Size = "sm",
+                            Gravity = VerticalDirectionType.Center
+                        },
+                        new BoxComponent()
+                        {
+                            Layout = BoxLayoutType.Vertical,
+                            Contents = new List<IComponent>()
+                            {
+                                new FillerComponent()
+                                { },
+                                new BoxComponent()
+                                {
+                                    Layout = BoxLayoutType.Vertical,
+                                    Contents = new List<IComponent>(),
+                                    CornerRadius = "30px",
+                                    Height = "12px",
+                                    Width = "12px",
+                                    BorderColor = "#EF454D",
+                                    BorderWidth = "2px"
+                                },
+                                new FillerComponent()
+                                { }
+                            },
+                            Flex = 0
+                        },
+                        new TextComponent()
+                        {
+                            Text = "Akihabara",
+                            Gravity = VerticalDirectionType.Center,
+                            Flex = 4,
+                            Size = "sm"
+                        }
+                    },
+                    Spacing = "lg",
+                    CornerRadius = "30px",
+                    Margin = "xl"
+                },
+                new BoxComponent()
+                {
+                    Layout = BoxLayoutType.Horizontal,
+                    Contents = new List<IComponent>()
+                    {
+                        new BoxComponent()
+                        {
+                            Layout = BoxLayoutType.Baseline,
+                            Contents = new List<IComponent>()
+                            {
+                                new FillerComponent() { }
+                            },
+                            Flex = 1
+                        },
+                        new BoxComponent()
+                        {
+                            Layout = BoxLayoutType.Vertical,
+                            Contents = new List<IComponent>()
+                            {
+                                new BoxComponent()
+                                {
+                                    Layout = BoxLayoutType.Horizontal,
+                                    Contents = new List<IComponent>()
+                                    {
+                                        new FillerComponent() { },
+                                        new BoxComponent()
+                                        {
+                                            Layout = BoxLayoutType.Vertical,
+                                            Contents = new List<IComponent>(),
+                                            Width = "2px",
+                                            BackgroundColor = "#B7B7B7"
+                                        },
+                                        new FillerComponent() { }
+                                    },
+                                    Flex = 1
+                                }
+                            },
+                            Width = "12px"
+                        },
+                        new TextComponent()
+                        {
+                            Text = "Walk 4min",
+                            Gravity = VerticalDirectionType.Center,
+                            Flex = 4,
+                            Size = "xs",
+                            Color = "#8c8c8c"
+                        }
+                    },
+                    Spacing = "lg",
+                    Height = "64px"
+                },
+                new BoxComponent()
+                {
+                    Layout = BoxLayoutType.Horizontal,
+                    Contents = new List<IComponent>()
+                    {
+                        new BoxComponent()
+                        {
+                            Layout = BoxLayoutType.Horizontal,
+                            Contents = new List<IComponent>()
+                            {
+                                new TextComponent()
+                                {
+                                    Text = "20:34",
+                                    Gravity = VerticalDirectionType.Center,
+                                    Size = "sm"
+                                }
+                            },
+                            Flex = 1
+                        },
+                        new BoxComponent()
+                        {
+                            Layout = BoxLayoutType.Vertical,
+                            Contents = new List<IComponent>()
+                            {
+                                new FillerComponent() { },
+                                new BoxComponent()
+                                {
+                                    Layout = BoxLayoutType.Vertical,
+                                    Contents = new List<IComponent>(),
+                                    CornerRadius = "30px",
+                                    Width = "12px",
+                                    Height = "12px",
+                                    BorderWidth = "2px",
+                                    BorderColor = "#6486E3"
+                                },
+                                new FillerComponent() { },
+                            },
+                            Flex = 0
+                        },
+                        new TextComponent()
+                        {
+                            Text = "Ochanomizu",
+                            Gravity = VerticalDirectionType.Center,
+                            Flex = 4,
+                            Size = "sm"
+                        }
+                    },
+                    Spacing = "lg",
+                    CornerRadius = "30px"
+                },
+                new BoxComponent()
+                {
+                    Layout = BoxLayoutType.Horizontal,
+                    Contents = new List<IComponent>()
+                    {
+                        new BoxComponent()
+                        {
+                            Layout = BoxLayoutType.Baseline,
+                            Contents = new List<IComponent>()
+                            {
+                                new FillerComponent() { }
+                            },
+                            Flex = 1
+                        },
+                        new BoxComponent()
+                        {
+                            Layout = BoxLayoutType.Vertical,
+                            Contents = new List<IComponent>()
+                            {
+                                new BoxComponent()
+                                {
+                                    Layout = BoxLayoutType.Horizontal,
+                                    Contents = new List<IComponent>()
+                                    {
+                                        new FillerComponent() { },
+                                        new BoxComponent()
+                                        {
+                                            Layout = BoxLayoutType.Vertical,
+                                            Contents = new List<IComponent>(),
+                                            Width = "2px",
+                                            BackgroundColor = "#6486E3"
+                                        },
+                                        new FillerComponent() { }
+                                    },
+                                    Flex = 1
+                                }
+                            },
+                            Width = "12px"
+                        },
+                        new TextComponent()
+                        {
+                            Text = "Metro 1hr",
+                            Gravity = VerticalDirectionType.Center,
+                            Flex = 4,
+                            Size = "xs",
+                            Color = "#8c8c8c"
+                        }
+                    },
+                    Spacing = "lg",
+                    Height = "64px"
+                },
+                new BoxComponent()
+                {
+                    Layout = BoxLayoutType.Horizontal,
+                    Contents = new List<IComponent>()
+                    {
+                        new TextComponent()
+                        {
+                            Text = "20:40",
+                            Gravity = VerticalDirectionType.Center,
+                            Size = "sm"
+                        },
+                        new BoxComponent()
+                        {
+                            Layout = BoxLayoutType.Vertical,
+                            Contents = new List<IComponent>()
+                            {
+                                new FillerComponent() { },
+                                new BoxComponent()
+                                {
+                                    Layout = BoxLayoutType.Vertical,
+                                    Contents = new List<IComponent>(),
+                                    CornerRadius = "30px",
+                                    Width = "12px",
+                                    Height = "12px",
+                                    BorderColor = "#6486E3",
+                                    BorderWidth = "2px"
+                                },
+                                new FillerComponent() { }
+                            },
+                            Flex = 0
+                        },
+                        new TextComponent()
+                        {
+                            Text = "Shinjuku",
+                            Gravity = VerticalDirectionType.Center,
+                            Flex = 4,
+                            Size = "sm"
+                        }
+                    },
+                    Spacing = "lg",
+                    CornerRadius = "30px"
+                }
+            }
+        }
+    }
+};
+```
 
 ## Receipt
 ```csharp
