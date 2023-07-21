@@ -450,6 +450,7 @@ var request = new FlexMessage()
     }
 };
 ```
+
 ## Hotel
 ```csharp
 var request = new FlexMessage()
