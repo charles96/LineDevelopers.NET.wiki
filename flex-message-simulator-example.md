@@ -1747,8 +1747,6 @@ var request = new FlexMessage()
 
 ## Receipt
 ```csharp
-using Line.Message;
-
 var request = new FlexMessage()
 {
     AltText = "flex receipt test",
