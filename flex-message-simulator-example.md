@@ -1158,6 +1158,275 @@ var request = new FlexMessage()
     }
 };
 ```
+## TODO app
+```csharp
+var request = new FlexMessage()
+{
+    AltText = "flex todo app message",
+    Contents = new Carousel()
+    {
+        Contents = new List<Bubble>()
+        {
+            new Bubble()
+            {
+                Size = BubbleSizeType.Nano,
+                Header = new BoxComponent()
+                {
+                    Layout = BoxLayoutType.Vertical,
+                    Contents = new List<IComponent>()
+                    {
+                        new TextComponent()
+                        {
+                            Text = "In Progress",
+                            Color = "#ffffff",
+                            Align = HorizontalDirectionType.Start,
+                            Size = "md",
+                            Gravity = VerticalDirectionType.Center
+                        },
+                        new TextComponent()
+                        {
+                            Text = "70%",
+                            Color = "#ffffff",
+                            Align = HorizontalDirectionType.Start,
+                            Size = "xs",
+                            Gravity = VerticalDirectionType.Center,
+                            Margin = "lg"
+                        },
+                        new BoxComponent()
+                        {
+                            Layout = BoxLayoutType.Vertical,
+                            Contents = new List<IComponent>()
+                            {
+                                new BoxComponent()
+                                {
+                                    Layout = BoxLayoutType.Vertical,
+                                    Contents = new List<IComponent>()
+                                    {
+                                        new FillerComponent() { }
+                                    },
+                                    Width = "70%",
+                                    BackgroundColor = "#0D8186",
+                                    Height = "6px"
+                                }
+                            },
+                            BackgroundColor = "#9FD8E36E",
+                            Height = "6px",
+                            Margin = "sm"
+                        }
+                    },
+                    BackgroundColor = "#27ACB2",
+                    PaddingTop = "19px",
+                    PaddingAll = "12px",
+                    PaddingBottom = "16px"
+                },
+                Body = new BoxComponent()
+                {
+                    Layout = BoxLayoutType.Vertical,
+                    Contents = new List<IComponent>()
+                    {
+                        new BoxComponent()
+                        {
+                            Layout = BoxLayoutType.Horizontal,
+                            Contents = new List<IComponent>()
+                            {
+                                new TextComponent()
+                                {
+                                    Text = "Buy milk and lettuce before class",
+                                    Color = "#8C8C8C",
+                                    Size = "sm",
+                                    Wrap = true
+                                }
+                            },
+                            Flex = 1
+                        }
+                    },
+                    Spacing = "md",
+                    PaddingAll = "12px"
+                },
+                Styles = new BubbleStyle()
+                {
+                    Footer = new BlockStyle()
+                    {
+                        Separator = false
+                    }
+                }
+            },
+            new Bubble()
+            {
+                Size = BubbleSizeType.Nano,
+                Header = new BoxComponent()
+                {
+                    Layout = BoxLayoutType.Vertical,
+                    Contents = new List<IComponent>()
+                    {
+                        new TextComponent()
+                        {
+                            Text = "Pending",
+                            Color = "#ffffff",
+                            Align = HorizontalDirectionType.Start,
+                            Size = "md",
+                            Gravity = VerticalDirectionType.Center
+                        },
+                        new TextComponent()
+                        {
+                            Text = "30%",
+                            Color = "#ffffff",
+                            Align = HorizontalDirectionType.Start,
+                            Size = "xs",
+                            Gravity = VerticalDirectionType.Center,
+                            Margin = "lg"
+                        },
+                        new BoxComponent()
+                        {
+                            Layout = BoxLayoutType.Vertical,
+                            Contents = new List<IComponent>()
+                            {
+                                new BoxComponent()
+                                {
+                                    Layout = BoxLayoutType.Vertical,
+                                    Contents = new List<IComponent>()
+                                    {
+                                        new FillerComponent()
+                                        {
+                                        }
+                                    },
+                                    Width = "30%",
+                                    BackgroundColor = "#DE5658",
+                                    Height = "6px"
+                                }
+                            },
+                            BackgroundColor = "#FAD2A76E",
+                            Height = "6px",
+                            Margin = "sm"
+                        }
+                    },
+                    BackgroundColor = "#FF6B6E",
+                    PaddingTop = "19px",
+                    PaddingAll = "12px",
+                    PaddingBottom = "16px"
+                },
+                Body = new BoxComponent()
+                {
+                    Layout = BoxLayoutType.Vertical,
+                    Contents = new List<IComponent>()
+                    {
+                        new BoxComponent()
+                        {
+                            Layout = BoxLayoutType.Horizontal,
+                            Contents = new List<IComponent>()
+                            {
+                                new TextComponent()
+                                {
+                                    Text = "Wash my car",
+                                    Color = "#8C8C8C",
+                                    Size = "sm",
+                                    Wrap = true
+                                }
+                            },
+                            Flex = 1
+                        }
+                    },
+                    Spacing = "md",
+                    PaddingAll = "12px"
+                },
+                Styles = new BubbleStyle()
+                {
+                    Footer = new BlockStyle()
+                    {
+                        Separator = false
+                    }
+                }
+            },
+            new Bubble()
+            {
+                Size = BubbleSizeType.Nano,
+                Header = new BoxComponent()
+                {
+                    Layout = BoxLayoutType.Vertical,
+                    Contents = new List<IComponent>()
+                    {
+                        new TextComponent()
+                        {
+                            Text = "In Progress",
+                            Color = "#ffffff",
+                            Align = HorizontalDirectionType.Start,
+                            Size = "md",
+                            Gravity = VerticalDirectionType.Center
+                        },
+                        new TextComponent()
+                        {
+                            Text = "100%",
+                            Color = "#ffffff",
+                            Align = HorizontalDirectionType.Start,
+                            Size = "xs",
+                            Gravity = VerticalDirectionType.Center,
+                            Margin = "lg"
+                        },
+                        new BoxComponent()
+                        {
+                            Layout = BoxLayoutType.Vertical,
+                            Contents = new List<IComponent>()
+                            {
+                                new BoxComponent()
+                                {
+                                    Layout = BoxLayoutType.Vertical,
+                                    Contents = new List<IComponent>()
+                                    {
+                                        new FillerComponent()
+                                        {
+                                        }
+                                    },
+                                    Width = "100%",
+                                    BackgroundColor = "#7D51E4",
+                                    Height = "6px"
+                                }
+                            },
+                            BackgroundColor = "#9FD8E36E",
+                            Height = "6px",
+                            Margin = "sm"
+                        }
+                    },
+                    BackgroundColor = "#A17DF5",
+                    PaddingTop = "19px",
+                    PaddingAll = "12px",
+                    PaddingBottom = "16px"
+                },
+                Body = new BoxComponent()
+                {
+                    Layout = BoxLayoutType.Vertical,
+                    Contents = new List<IComponent>()
+                    {
+                        new BoxComponent()
+                        {
+                            Layout = BoxLayoutType.Horizontal,
+                            Contents = new List<IComponent>()
+                            {
+                                new TextComponent()
+                                {
+                                    Text = "Buy milk and lettuce before class",
+                                    Color = "#8C8C8C",
+                                    Size = "sm",
+                                    Wrap = true
+                                }
+                            },
+                            Flex = 1
+                        }
+                    },
+                    Spacing = "md",
+                    PaddingAll = "12px"
+                },
+                Styles = new BubbleStyle()
+                {
+                    Footer = new BlockStyle()
+                    {
+                        Separator = false
+                    }
+                }
+            }
+        }
+    }
+};
+```
 
 ## Receipt
 ```csharp
