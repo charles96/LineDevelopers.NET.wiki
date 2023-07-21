@@ -1,6 +1,7 @@
 # [FLEX MESSAGE SIMULATOR](https://developers.line.biz/flex-simulator/)
 ## Restaurant
 ```csharp
+
 var request = new FlexMessage()
 {
     AltText = "flex restaurant message test",
@@ -21,111 +22,111 @@ var request = new FlexMessage()
         {
             Layout = BoxLayoutType.Vertical,
             Contents = new List<IComponent>()
+            {
+                new TextComponent()
+                {
+                    Text = "Brown Cafe",
+                    Weight = WeightType.Bold,
+                    Size = "xl"
+                },
+                new BoxComponent()
+                {
+                    Layout = BoxLayoutType.Baseline,
+                    Margin = "md",
+                    Contents = new List<IComponent>()
+                    {
+                        new IconComponent()
                         {
-                            new TextComponent()
+                            Size = "sm",
+                            Url = "https://scdn.line-apps.com/n/channel_devcenter/img/fx/review_gold_star_28.png"
+                        },
+                        new IconComponent()
+                        {
+                            Size = "sm",
+                            Url = "https://scdn.line-apps.com/n/channel_devcenter/img/fx/review_gold_star_28.png"
+                        },
+                        new IconComponent()
+                        {
+                            Size = "sm",
+                            Url = "https://scdn.line-apps.com/n/channel_devcenter/img/fx/review_gold_star_28.png"
+                        },
+                        new IconComponent()
+                        {
+                            Size = "sm",
+                            Url = "https://scdn.line-apps.com/n/channel_devcenter/img/fx/review_gold_star_28.png"
+                        },
+                        new IconComponent()
+                        {
+                            Size = "sm",
+                            Url = "https://scdn.line-apps.com/n/channel_devcenter/img/fx/review_gray_star_28.png"
+                        },
+                        new TextComponent()
+                        {
+                            Text = "4.0",
+                            Size = "sm",
+                            Color = "#999999",
+                            Margin = "md",
+                            Flex = 0
+                        }
+                    }
+                },
+                new BoxComponent()
+                {
+                    Layout = BoxLayoutType.Vertical,
+                    Margin = "lg",
+                    Spacing = "sm",
+                    Contents = new List<IComponent>()
+                    {
+                        new BoxComponent()
+                        {
+                            Layout = BoxLayoutType.Baseline,
+                            Spacing = "sm",
+                            Contents = new List<IComponent>()
                             {
-                                Text = "Brown Cafe",
-                                Weight = WeightType.Bold,
-                                Size = "xl"
-                            },
-                            new BoxComponent()
-                            {
-                                Layout = BoxLayoutType.Baseline,
-                                Margin = "md",
-                                Contents = new List<IComponent>()
+                                new TextComponent()
                                 {
-                                    new IconComponent()
-                                    {
-                                        Size = "sm",
-                                        Url = "https://scdn.line-apps.com/n/channel_devcenter/img/fx/review_gold_star_28.png"
-                                    },
-                                    new IconComponent()
-                                    {
-                                        Size = "sm",
-                                        Url = "https://scdn.line-apps.com/n/channel_devcenter/img/fx/review_gold_star_28.png"
-                                    },
-                                    new IconComponent()
-                                    {
-                                        Size = "sm",
-                                        Url = "https://scdn.line-apps.com/n/channel_devcenter/img/fx/review_gold_star_28.png"
-                                    },
-                                    new IconComponent()
-                                    {
-                                        Size = "sm",
-                                        Url = "https://scdn.line-apps.com/n/channel_devcenter/img/fx/review_gold_star_28.png"
-                                    },
-                                    new IconComponent()
-                                    {
-                                        Size = "sm",
-                                        Url = "https://scdn.line-apps.com/n/channel_devcenter/img/fx/review_gray_star_28.png"
-                                    },
-                                    new TextComponent()
-                                    {
-                                        Text = "4.0",
-                                        Size = "sm",
-                                        Color = "#999999",
-                                        Margin = "md",
-                                        Flex = 0
-                                    }
-                                }
-                            },
-                            new BoxComponent()
-                            {
-                                Layout = BoxLayoutType.Vertical,
-                                Margin = "lg",
-                                Spacing = "sm",
-                                Contents = new List<IComponent>()
+                                    Text = "Place",
+                                    Color = "#aaaaaa",
+                                    Size = "sm",
+                                    Flex = 1
+                                },
+                                new TextComponent()
                                 {
-                                    new BoxComponent()
-                                    {
-                                        Layout = BoxLayoutType.Baseline,
-                                        Spacing = "sm",
-                                        Contents = new List<IComponent>()
-                                        {
-                                            new TextComponent()
-                                            {
-                                                Text = "Place",
-                                                Color = "#aaaaaa",
-                                                Size = "sm",
-                                                Flex = 1
-                                            },
-                                            new TextComponent()
-                                            {
-                                                Text = "Miraina Tower, 4-1-6 Shinjuku, Tokyo",
-                                                Wrap = true,
-                                                Color = "#666666",
-                                                Size = "sm",
-                                                Flex = 5
-                                            }
-                                        }
-                                    }
-                                }
-
-                            },
-                            new BoxComponent()
-                            {
-                                Layout = BoxLayoutType.Baseline,
-                                Spacing = "sm",
-                                Contents = new List<IComponent>()
-                                {
-                                    new TextComponent()
-                                    {
-                                        Text = "Time",
-                                        Color = "#aaaaaa",
-                                        Size = "sm",
-                                        Flex= 1
-                                    },
-                                    new TextComponent()
-                                    {
-                                        Text =  "10:00 - 23:00",
-                                        Wrap = true,
-                                        Color = "#666666",
-                                        Size = "sm",
-                                        Flex = 5
-                                    }
+                                    Text = "Miraina Tower, 4-1-6 Shinjuku, Tokyo",
+                                    Wrap = true,
+                                    Color = "#666666",
+                                    Size = "sm",
+                                    Flex = 5
                                 }
                             }
                         }
+                    }
+
+                },
+                new BoxComponent()
+                {
+                    Layout = BoxLayoutType.Baseline,
+                    Spacing = "sm",
+                    Contents = new List<IComponent>()
+                    {
+                        new TextComponent()
+                        {
+                            Text = "Time",
+                            Color = "#aaaaaa",
+                            Size = "sm",
+                            Flex= 1
+                        },
+                        new TextComponent()
+                        {
+                            Text =  "10:00 - 23:00",
+                            Wrap = true,
+                            Color = "#666666",
+                            Size = "sm",
+                            Flex = 5
+                        }
+                    }
+                }
+            }
         },
         Footer = new BoxComponent()
         {
