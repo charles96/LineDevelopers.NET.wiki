@@ -132,34 +132,34 @@ var request = new FlexMessage()
             Layout = BoxLayoutType.Vertical,
             Spacing = "sm",
             Contents = new List<IComponent>()
-                        {
-                            new ButtonComponent()
-                            {
-                                Style = ButtonStyleType.Link,
-                                Height = "sm",
-                                Action = new UriAction()
-                                {
-                                    Label = "CALL",
-                                    Uri = "https://linecorp.com"
-                                }
-                            },
-                            new ButtonComponent()
-                            {
-                                Style = ButtonStyleType.Link,
-                                Height = "sm",
-                                Action = new UriAction()
-                                {
-                                    Label = "WEBSITE",
-                                    Uri = "https://linecorp.com"
-                                }
-                            },
-                            new BoxComponent()
-                            {
-                                Layout = BoxLayoutType.Vertical,
-                                Contents = new List<IComponent>(),
-                                Margin = "sm"
-                            }
-                        },
+            {
+                new ButtonComponent()
+                {
+                    Style = ButtonStyleType.Link,
+                    Height = "sm",
+                    Action = new UriAction()
+                    {
+                        Label = "CALL",
+                        Uri = "https://linecorp.com"
+                    }
+                },
+                new ButtonComponent()
+                {
+                    Style = ButtonStyleType.Link,
+                    Height = "sm",
+                    Action = new UriAction()
+                    {
+                        Label = "WEBSITE",
+                        Uri = "https://linecorp.com"
+                    }
+                },
+                new BoxComponent()
+                {
+                    Layout = BoxLayoutType.Vertical,
+                    Contents = new List<IComponent>(),
+                    Margin = "sm"
+                }
+            },
             Flex = 0
         },
     },
