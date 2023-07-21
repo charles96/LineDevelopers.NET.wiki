@@ -1031,6 +1031,134 @@ var request = new FlexMessage()
 };
 ```
 
+## Social
+```csharp
+var request = new FlexMessage()
+{
+    AltText = "social flex message",
+    Contents = new Bubble()
+    {
+        Body = new BoxComponent()
+        {
+            Layout = BoxLayoutType.Vertical,
+            Contents = new List<IComponent>()
+            {
+                new BoxComponent()
+                {
+                    Layout = BoxLayoutType.Horizontal,
+                    Contents = new List<IComponent>()
+                    {
+                        new ImageComponent()
+                        {
+                            Url = "https://scdn.line-apps.com/n/channel_devcenter/img/flexsnapshot/clip/clip7.jpg",
+                            Size = "5xl",
+                            AspectMode = AspectModeType.Cover,
+                            AspectRatio = "150:196",
+                            Gravity = VerticalDirectionType.Center,
+                            Flex = 1
+                        },
+                        new BoxComponent()
+                        {
+                            Layout = BoxLayoutType.Vertical,
+                            Contents = new List<IComponent>()
+                            {
+                                new ImageComponent()
+                                {
+                                    Url = "https://scdn.line-apps.com/n/channel_devcenter/img/flexsnapshot/clip/clip8.jpg",
+                                    Size = "full",
+                                    AspectMode = AspectModeType.Cover,
+                                    AspectRatio = "150:98",
+                                    Gravity = VerticalDirectionType.Center
+                                },
+                                new ImageComponent()
+                                {
+                                    Url = "https://scdn.line-apps.com/n/channel_devcenter/img/flexsnapshot/clip/clip9.jpg",
+                                    Size = "full",
+                                    AspectMode = AspectModeType.Cover,
+                                    AspectRatio = "150:98",
+                                    Gravity = VerticalDirectionType.Center
+                                }
+                            },
+                            Flex = 1
+                        }
+                    }
+                },
+                new BoxComponent()
+                {
+                    Layout = BoxLayoutType.Horizontal,
+                    Contents = new List<IComponent>()
+                    {
+                        new BoxComponent()
+                        {
+                            Layout = BoxLayoutType.Vertical,
+                            Contents = new List<IComponent>()
+                            {
+                                new ImageComponent()
+                                {
+                                    Url = "https://scdn.line-apps.com/n/channel_devcenter/img/flexsnapshot/clip/clip13.jpg",
+                                    AspectMode = AspectModeType.Cover,
+                                    Size = "full"
+                                }
+                            },
+                            CornerRadius = "100px",
+                            Width = "72px",
+                            Height = "72px"
+                        },
+                        new BoxComponent()
+                        {
+                            Layout = BoxLayoutType.Vertical,
+                            Contents = new List<IComponent>()
+                            {
+                                new TextComponent()
+                                {
+                                    Contents = new List<SpanComponent>()
+                                    {
+                                        new SpanComponent()
+                                        {
+                                            Text = "brown_05",
+                                            Weight = WeightType.Bold,
+                                            Color = "#000000"
+                                        },
+                                        new SpanComponent()
+                                        {
+                                            Text = " "
+                                        },
+                                        new SpanComponent()
+                                        {
+                                            Text = "I went to the Brown&Cony cafe in Tokyo and took a picture"
+                                        }
+                                    },
+                                    Size = "sm",
+                                    Wrap = true
+                                },
+                                new BoxComponent()
+                                {
+                                    Layout = BoxLayoutType.Baseline,
+                                    Contents = new List<IComponent>()
+                                    {
+                                        new TextComponent()
+                                        {
+                                            Text = "1,140,753 Like",
+                                            Size = "sm",
+                                            Color = "#bcbcbc"
+                                        }
+                                    },
+                                    Spacing = "sm",
+                                    Margin = "md"
+                                }
+                            }
+                        }
+                    },
+                    Spacing = "xl",
+                    PaddingAll = "20px"
+                }
+            },
+            PaddingAll = "0px"
+        }
+    }
+};
+```
+
 ## Receipt
 ```csharp
 using Line.Message;
