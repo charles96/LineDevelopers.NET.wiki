@@ -1,7 +1,6 @@
 # [FLEX MESSAGE SIMULATOR](https://developers.line.biz/flex-simulator/)
 ## Restaurant
 ```csharp
-
 var request = new FlexMessage()
 {
     AltText = "flex restaurant message test",
@@ -166,6 +165,292 @@ var request = new FlexMessage()
     },
 };
 ```
+## Apparel
+```csharp
+var request = new FlexMessage()
+{
+    AltText = "flex apparel message",
+    Contents = new Carousel()
+    {
+        Contents = new List<Bubble>()
+        {
+            new Bubble()
+            {
+                Body = new BoxComponent()
+                {
+                    Layout = BoxLayoutType.Vertical,
+                    Contents = new List<IComponent>()
+                    {
+                        new ImageComponent()
+                        {
+                            Url = "https://scdn.line-apps.com/n/channel_devcenter/img/flexsnapshot/clip/clip1.jpg",
+                            Size = "full",
+                            AspectMode = AspectModeType.Cover,
+                            AspectRatio = "2:3",
+                            Gravity = VerticalDirectionType.Top
+                        },
+                        new BoxComponent()
+                        {
+                            Layout = BoxLayoutType.Vertical,
+                            Contents = new List<IComponent>()
+                            {
+                                new BoxComponent()
+                                {
+                                    Layout = BoxLayoutType.Vertical,
+                                    Contents = new List<IComponent>()
+                                    {
+                                        new TextComponent()
+                                        {
+                                            Text = "Brown's T-shirts",
+                                            Size = "xl",
+                                            Color = "#ffffff",
+                                            Weight = WeightType.Bold
+                                        }
+                                    }
+                                },
+                                new BoxComponent()
+                                {
+                                    Layout = BoxLayoutType.Baseline,
+                                    Contents = new List<IComponent>()
+                                    {
+                                        new TextComponent()
+                                        {
+                                            Text = "35,800",
+                                            Color = "#ebebeb",
+                                            Size = "sm",
+                                            Flex = 0
+                                        },
+                                        new TextComponent()
+                                        {
+                                            Text = "75,000",
+                                            Color = "#ffffffcc",
+                                            Decoration = DecorationType.LineThrough,
+                                            Gravity = VerticalDirectionType.Bottom,
+                                            Flex = 0,
+                                            Size = "sm"
+                                        }
+                                    },
+                                    Spacing = "lg"
+                                },
+                                new BoxComponent()
+                                {
+                                    Layout = BoxLayoutType.Vertical,
+                                    Contents = new List<IComponent>()
+                                    {
+                                        new FillerComponent()
+                                        {
+                                        },
+                                        new BoxComponent()
+                                        {
+                                            Layout = BoxLayoutType.Baseline,
+                                            Contents = new List<IComponent>()
+                                            {
+                                                new FillerComponent()
+                                                {
+                                                },
+                                                new IconComponent()
+                                                {
+                                                    Url = "https://scdn.line-apps.com/n/channel_devcenter/img/flexsnapshot/clip/clip14.png"
+                                                },
+                                                new TextComponent()
+                                                {
+                                                    Text = "Add to cart",
+                                                    Color = "#ffffff",
+                                                    Flex= 0,
+                                                    OffsetTop = "-2px"
+                                                },
+                                                new FillerComponent()
+                                                {
+                                                }
+                                            },
+                                            Spacing = "sm"
+                                        },
+                                        new FillerComponent()
+                                        {
+                                        }
+                                    },
+                                    BorderWidth = "1px",
+                                    CornerRadius = "4px",
+                                    Spacing = "sm",
+                                    BorderColor = "#ffffff",
+                                    Margin = "xxl",
+                                    Height = "40px"
+                                }
+                            },
+                            Position = PositionType.Absolute,
+                            OffsetBottom = "0px",
+                            OffsetStart = "0px",
+                            OffsetEnd = "0px",
+                            BackgroundColor = "#03303Acc",
+                            PaddingAll = "20px",
+                            PaddingTop = "18px"
+        
+                        },
+                        new BoxComponent()
+                        {
+                            Layout = BoxLayoutType.Vertical,
+                            Contents = new List<IComponent>()
+                            {
+                                new TextComponent()
+                                {
+                                    Text = "SALE",
+                                    Color = "#ffffff",
+                                    Align = HorizontalDirectionType.Center,
+                                    Size = "xs",
+                                    OffsetTop = "3px"
+                                }
+                            },
+                            Position = PositionType.Absolute,
+                            CornerRadius = "20px",
+                            OffsetTop = "18px",
+                            BackgroundColor = "#ff334b",
+                            OffsetStart = "18px",
+                            Height = "25px",
+                            Width = "53px"
+                        }
+                    },
+                    PaddingAll = "0px"
+                }
+            },
+            new Bubble()
+            {
+                Body = new BoxComponent()
+                {
+                    Layout = BoxLayoutType.Vertical,
+                    Contents = new List<IComponent>()
+                    {
+                        new ImageComponent()
+                        {
+                            Url = "https://scdn.line-apps.com/n/channel_devcenter/img/flexsnapshot/clip/clip2.jpg",
+                            Size = "full",
+                            AspectMode = AspectModeType.Cover,
+                            AspectRatio = "2:3",
+                            Gravity = VerticalDirectionType.Top
+                        },
+                        new BoxComponent()
+                        {
+                            Layout = BoxLayoutType.Vertical,
+                            Contents = new List<IComponent>()
+                            {
+                                new BoxComponent()
+                                {
+                                    Layout = BoxLayoutType.Vertical,
+                                    Contents = new List<IComponent>()
+                                    {
+                                        new TextComponent()
+                                        {
+                                            Text = "Cony's T-shirts",
+                                            Size = "xl",
+                                            Color = "#ffffff",
+                                            Weight = WeightType.Bold
+                                        }
+                                    }
+                                },
+                                new BoxComponent()
+                                {
+                                    Layout = BoxLayoutType.Baseline,
+                                    Contents = new List<IComponent>()
+                                    {
+                                        new TextComponent()
+                                        {
+                                            Text = "W35,800",
+                                            Color = "#ebebeb",
+                                            Size = "sm",
+                                            Flex = 0
+                                        },
+                                        new TextComponent()
+                                        {
+                                            Text = "W75,000",
+                                            Color = "#ffffffcc",
+                                            Decoration = DecorationType.LineThrough,
+                                            Gravity = VerticalDirectionType.Bottom,
+                                            Flex = 0,
+                                            Size = "sm"
+                                        }
+                                    },
+                                    Spacing = "lg"
+                                },
+                                new BoxComponent()
+                                {
+                                    Layout = BoxLayoutType.Vertical,
+                                    Contents = new List<IComponent>()
+                                    {
+                                        new BoxComponent()
+                                        {
+                                            Layout = BoxLayoutType.Baseline,
+                                            Contents = new List<IComponent>()
+                                            {
+                                                new FillerComponent()
+                                                {
+                                                },
+                                                new IconComponent()
+                                                {
+                                                    Url = "https://scdn.line-apps.com/n/channel_devcenter/img/flexsnapshot/clip/clip14.png"
+                                                },
+                                                new TextComponent()
+                                                {
+                                                    Text = "Add to cart",
+                                                    Color = "#ffffff",
+                                                    Flex = 0,
+                                                    OffsetTop = "-2px"
+                                                },
+                                                new FillerComponent()
+                                                {
+                                                }
+                                            },
+                                            Spacing = "sm"
+                                        },
+                                        new FillerComponent()
+                                        {
+                                        }
+                                    },
+                                    BorderWidth = "1px",
+                                    CornerRadius = "4px",
+                                    Spacing = "sm",
+                                    BorderColor = "#ffffff",
+                                    Margin = "xxl",
+                                    Height = "40px"
+                                }
+                            },
+                            Position = PositionType.Absolute,
+                            OffsetBottom = "0px",
+                            OffsetStart = "0px",
+                            OffsetEnd = "0px",
+                            BackgroundColor = "#9C8E7Ecc",
+                            PaddingAll = "20px",
+                            PaddingTop = "18px"
+                        },
+                        new BoxComponent()
+                        {
+                            Layout = BoxLayoutType.Vertical,
+                            Contents = new List<IComponent>()
+                            {
+                                new TextComponent()
+                                {
+                                    Text = "SALE",
+                                    Color = "#ffffff",
+                                    Align = HorizontalDirectionType.Center,
+                                    Size = "xs",
+                                    OffsetTop = "3px"
+                                }
+                            },
+                            Position = PositionType.Absolute,
+                            CornerRadius = "20px",
+                            OffsetTop = "18px",
+                            BackgroundColor = "#ff334b",
+                            OffsetStart = "18px",
+                            Height = "25px",
+                            Width = "53px"
+                        }
+                    },
+                    PaddingAll = "0px"
+                }
+            }
+        }
+    }
+};
+```
+
 ## Receipt
 ```csharp
 using Line.Message;
