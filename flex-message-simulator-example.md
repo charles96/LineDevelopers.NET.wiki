@@ -1980,3 +1980,498 @@ var request = new FlexMessage()
 };
 ```
 
+## Shopping
+```csharp
+var request = new FlexMessage()
+{
+    AltText = "flex shopping message",
+    Contents = new Carousel()
+    {
+        Contents = new List<Bubble>()
+        {
+            new Bubble()
+            {
+                Hero = new ImageComponent()
+                {
+                    Size = "full",
+                    AspectRatio = "20:13",
+                    AspectMode = AspectModeType.Cover,
+                    Url = "https://scdn.line-apps.com/n/channel_devcenter/img/fx/01_5_carousel.png"
+                },
+                Body = new BoxComponent()
+                {
+                    Layout = BoxLayoutType.Vertical,
+                    Spacing = "sm",
+                    Contents = new List<IComponent>()
+                    {
+                        new TextComponent()
+                        {
+                            Text = "Arm Chair, White",
+                            Wrap = true,
+                            Weight = WeightType.Bold,
+                            Size = "xl"
+                        },
+                        new BoxComponent()
+                        {
+                            Layout = BoxLayoutType.Baseline,
+                            Contents = new List<IComponent>()
+                            {
+                                new TextComponent()
+                                {
+                                    Text = "$49",
+                                    Wrap = true,
+                                    Weight = WeightType.Bold,
+                                    Size = "xl",
+                                    Flex = 0
+                                },
+                                new TextComponent()
+                                {
+                                    Text = ".99",
+                                    Wrap = true,
+                                    Weight = WeightType.Bold,
+                                    Size = "sm",
+                                    Flex = 0
+                                }
+                            }
+                        }
+                    }
+                },
+                Footer = new BoxComponent()
+                {
+                    Layout = BoxLayoutType.Vertical,
+                    Spacing = "sm",
+                    Contents = new List<IComponent>()
+                    {
+                        new ButtonComponent()
+                        {
+                            Style = ButtonStyleType.Primary,
+                            Action = new UriAction()
+                            {
+                                Label = "Add to Cart",
+                                Uri = "https://linecorp.com"
+                            }
+                        },
+                        new ButtonComponent()
+                        {
+                            Action = new UriAction()
+                            {
+                                Label = "Add to wishlist",
+                                Uri = "https://linecorp.com"
+                            }
+                        }
+                    }
+                }
+            },
+            new Bubble()
+            {
+                Hero = new ImageComponent()
+                {
+                    Size = "full",
+                    AspectRatio = "20:13",
+                    AspectMode = AspectModeType.Cover,
+                    Url = "https://scdn.line-apps.com/n/channel_devcenter/img/fx/01_6_carousel.png"
+                },
+                Body = new BoxComponent()
+                {
+                    Layout = BoxLayoutType.Vertical,
+                    Spacing = "sm",
+                    Contents = new List<IComponent>()
+                    {
+                        new TextComponent()
+                        {
+                            Text = "Metal Desk Lamp",
+                            Wrap = true,
+                            Weight = WeightType.Bold,
+                            Size = "xl"
+                        },
+                        new BoxComponent()
+                        {
+                            Layout = BoxLayoutType.Baseline,
+                            Flex = 1,
+                            Contents = new List<IComponent>()
+                            {
+                                new TextComponent()
+                                {
+                                    Text = "$11",
+                                    Wrap = true,
+                                    Weight = WeightType.Bold,
+                                    Size = "xl",
+                                    Flex = 0
+                                },
+                                new TextComponent()
+                                {
+                                    Text = ".99",
+                                    Wrap = true,
+                                    Weight = WeightType.Bold,
+                                    Size = "sm",
+                                    Flex = 0
+                                }
+                            }
+                        },
+                        new TextComponent()
+                        {
+                            Text = "Temporarily out of stock",
+                            Wrap = true,
+                            Size = "xxs",
+                            Margin = "md",
+                            Color = "#ff5551",
+                            Flex = 0
+                        }
+                    }
+                },
+                Footer = new BoxComponent()
+                {
+                    Layout = BoxLayoutType.Vertical,
+                    Spacing = "sm",
+                    Contents = new List<IComponent>()
+                    {
+                        new ButtonComponent()
+                        {
+                            Flex = 2,
+                            Style = ButtonStyleType.Primary,
+                            Color = "#aaaaaa",
+                            Action = new UriAction()
+                            {
+                                Label = "Add to Cart",
+                                Uri = "https://linecorp.com"
+                            }
+                        },
+                        new ButtonComponent()
+                        {
+                            Action = new UriAction()
+                            {
+                                Label = "Add to wish list",
+                                Uri = "https://linecorp.com"
+                            }
+                        }
+                    }
+                }
+            },
+            new Bubble()
+            {
+                Body = new BoxComponent()
+                {
+                    Layout = BoxLayoutType.Vertical,
+                    Spacing = "sm",
+                    Contents = new List<IComponent>()
+                    {
+                        new ButtonComponent()
+                        {
+                            Flex = 1,
+                            Gravity = VerticalDirectionType.Center,
+                            Action = new UriAction()
+                            {
+                                Label = "See more",
+                                Uri = "https://linecorp.com"
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+};
+```
+
+## Menu
+```csharp
+var request = new FlexMessage()
+{
+    AltText = "flex menu message",
+    Contents = new Bubble()
+    {
+        Hero = new ImageComponent()
+        {
+            Url = "https://scdn.line-apps.com/n/channel_devcenter/img/fx/01_2_restaurant.png",
+            Size = "full",
+            AspectRatio = "20:13",
+            AspectMode = AspectModeType.Cover,
+            Action = new UriAction()
+            {
+                Uri = "https://linecorp.com"
+            }
+        },
+        Body = new BoxComponent()
+        {
+            Layout = BoxLayoutType.Vertical,
+            Spacing = "md",
+            Action = new UriAction()
+            {
+                Uri = "https://linecorp.com"
+            },
+            Contents = new List<IComponent>()
+            {
+                new TextComponent()
+                {
+                    Text = "Brown's Burger",
+                    Size = "xl",
+                    Weight = WeightType.Bold
+                },
+                new BoxComponent()
+                {
+                    Layout = BoxLayoutType.Vertical,
+                    Spacing = "sm",
+                    Contents = new List<IComponent>()
+                    {
+                        new BoxComponent()
+                        {
+                            Layout = BoxLayoutType.Baseline,
+                            Contents = new List<IComponent>()
+                            {
+                                new IconComponent()
+                                {
+                                    Url = "https://scdn.line-apps.com/n/channel_devcenter/img/fx/restaurant_regular_32.png"
+                                },
+                                new TextComponent()
+                                {
+                                    Text = "$10.5",
+                                    Weight = WeightType.Bold,
+                                    Margin = "sm",
+                                    Flex = 0
+                                },
+                                new TextComponent()
+                                {
+                                    Text = "400kcl",
+                                    Size = "sm",
+                                    Align = HorizontalDirectionType.End,
+                                    Color = "#aaaaaa"
+                                }
+                            }
+                        },
+                        new BoxComponent()
+                        {
+                            Layout = BoxLayoutType.Baseline,
+                            Contents = new List<IComponent>()
+                            {
+                                new IconComponent()
+                                {
+                                    Url = "https://scdn.line-apps.com/n/channel_devcenter/img/fx/restaurant_large_32.png"
+                                },
+                                new TextComponent()
+                                {
+                                    Text = "$15.5",
+                                    Weight = WeightType.Bold,
+                                    Margin = "sm",
+                                    Flex = 0
+                                },
+                                new TextComponent()
+                                {
+                                    Text = "550kcl",
+                                    Size = "sm",
+                                    Align = HorizontalDirectionType.End,
+                                    Color = "#aaaaaa"
+                                }
+                            }
+                        }
+                    }
+                },
+                new TextComponent()
+                {
+                    Text = "Sauce, Onions, Pickles, Lettuce & Cheese",
+                    Wrap = true,
+                    Color = "#aaaaaa",
+                    Size = "xxs"
+                }
+            }
+        },
+        Footer = new BoxComponent()
+        {
+            Layout = BoxLayoutType.Vertical,
+            Contents = new List<IComponent>()
+            {
+                new ButtonComponent()
+                {
+                    Style = ButtonStyleType.Primary,
+                    Color = "#905c44",
+                    Margin = "xxl",
+                    Action = new UriAction()
+                    {
+                        Label = "Add to Cart",
+                        Uri = "https://linecorp.com"
+                    }
+                }
+            }
+        }
+    }
+};
+```
+
+## Ticket
+```csharp
+var request = new FlexMessage()
+{
+    AltText = "flex ticket meessage",
+    Contents = new Bubble()
+    {
+        Hero = new ImageComponent()
+        {
+            Url = "https://scdn.line-apps.com/n/channel_devcenter/img/fx/01_3_movie.png",
+            Size = "full",
+            AspectRatio = "20:13",
+            AspectMode = AspectModeType.Cover,
+            Action = new UriAction()
+            {
+                Uri = "http://linecorp.com/"
+            }
+        },
+        Body = new BoxComponent()
+        {
+            Layout = BoxLayoutType.Vertical,
+            Spacing = "md",
+            Contents = new List<IComponent>()
+            {
+                new TextComponent()
+                {
+                    Text = "BROWN'S ADVENTURE\nIN MOVIE",
+                    Wrap = true,
+                    Weight = WeightType.Bold,
+                    Gravity = VerticalDirectionType.Center,
+                    Size = "xl"
+                },
+                new BoxComponent()
+                {
+                    Layout = BoxLayoutType.Baseline,
+                    Margin = "md",
+                    Contents = new List<IComponent>()
+                    {
+                        new IconComponent()
+                        {
+                            Size = "sm",
+                            Url = "https://scdn.line-apps.com/n/channel_devcenter/img/fx/review_gold_star_28.png"
+                        },
+                        new IconComponent()
+                        {
+                            Size = "sm",
+                            Url = "https://scdn.line-apps.com/n/channel_devcenter/img/fx/review_gold_star_28.png"
+                        },
+                        new IconComponent()
+                        {
+                            Size = "sm",
+                            Url = "https://scdn.line-apps.com/n/channel_devcenter/img/fx/review_gold_star_28.png"
+                        },
+                        new IconComponent()
+                        {
+                            Size = "sm",
+                            Url = "https://scdn.line-apps.com/n/channel_devcenter/img/fx/review_gold_star_28.png"
+                        },
+                        new IconComponent()
+                        {
+                            Size = "sm",
+                            Url = "https://scdn.line-apps.com/n/channel_devcenter/img/fx/review_gray_star_28.png"
+                        },
+                        new TextComponent()
+                        {
+                            Text = "4.0",
+                            Size = "sm",
+                            Color = "#999999",
+                            Margin = "md",
+                            Flex = 0
+                        }
+                    }
+                },
+                new BoxComponent()
+                {
+                    Layout = BoxLayoutType.Vertical,
+                    Margin = "lg",
+                    Spacing = "sm",
+                    Contents = new List<IComponent>()
+                    {
+                        new BoxComponent()
+                        {
+                            Layout = BoxLayoutType.Baseline,
+                            Spacing = "sm",
+                            Contents = new List<IComponent>()
+                            {
+                                new TextComponent()
+                                {
+                                    Text = "Date",
+                                    Color = "#aaaaaa",
+                                    Size = "sm",
+                                    Flex = 1
+                                },
+                                new TextComponent()
+                                {
+                                    Text = "Monday 25, 9:00PM",
+                                    Wrap = true,
+                                    Size = "sm",
+                                    Color = "#666666",
+                                    Flex = 4
+                                }
+                            }
+                        },
+                        new BoxComponent()
+                        {
+                            Layout = BoxLayoutType.Baseline,
+                            Spacing = "sm",
+                            Contents = new List<IComponent>()
+                            {
+                                new TextComponent()
+                                {
+                                    Text = "Place",
+                                    Color = "#aaaaaa",
+                                    Size = "sm",
+                                    Flex = 1
+                                },
+                                new TextComponent()
+                                {
+                                    Text = "7 Floor, No.3",
+                                    Wrap = true,
+                                    Color = "#666666",
+                                    Size = "sm",
+                                    Flex = 4
+                                }
+                            }
+                        },
+                        new BoxComponent()
+                        {
+                            Layout = BoxLayoutType.Baseline,
+                            Spacing = "sm",
+                            Contents = new List<IComponent>()
+                            {
+                                new TextComponent()
+                                {
+                                    Text = "Seats",
+                                    Color = "#aaaaaa",
+                                    Size = "sm",
+                                    Flex = 1
+                                },
+                                new TextComponent()
+                                {
+                                    Text = "C Row, 18 Seat",
+                                    Wrap = true,
+                                    Color = "#666666",
+                                    Size = "sm",
+                                    Flex = 4
+                                }
+                            }
+                        }
+                    }
+                },
+                new BoxComponent()
+                {
+                    Layout = BoxLayoutType.Vertical,
+                    Margin = "xxl",
+                    Contents = new List<IComponent>()
+                    {
+                        new ImageComponent()
+                        {
+                            Url = "https://scdn.line-apps.com/n/channel_devcenter/img/fx/linecorp_code_withborder.png",
+                            AspectMode = AspectModeType.Cover,
+                            Size = "xl",
+                            Margin = "md"
+                        },
+                        new TextComponent()
+                        {
+                            Text = "You can enter the theater by using this code instead of a ticket",
+                            Color = "#aaaaaa",
+                            Wrap = true,
+                            Margin = "xxl",
+                            Size = "xs"
+                        }
+                    }
+                }
+            }
+        }
+    }
+};
+```
