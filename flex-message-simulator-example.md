@@ -592,6 +592,295 @@ var request = new FlexMessage()
     }
 };
 ```
+
+## Local Search
+```csharp
+var request = new FlexMessage()
+{
+    AltText = "flex local search test",
+    Contents = new Carousel()
+    {
+        Contents = new List<Bubble>()
+        {
+            new Bubble()
+            {
+                Size = BubbleSizeType.Micro,
+                Hero = new ImageComponent()
+                {
+                    Url = "https://scdn.line-apps.com/n/channel_devcenter/img/flexsnapshot/clip/clip10.jpg",
+                    Size = "full",
+                    AspectMode = AspectModeType.Cover,
+                    AspectRatio = "320:213"
+                },
+                Body = new BoxComponent()
+                {
+                    Layout = BoxLayoutType.Vertical,
+                    Contents = new List<IComponent>()
+                    {
+                        new TextComponent()
+                        {
+                            Text = "Brown Cafe",
+                            Weight = WeightType.Bold,
+                            Size = "sm",
+                            Wrap = true
+                        },
+                        new BoxComponent()
+                        {
+                            Layout = BoxLayoutType.Baseline,
+                            Contents = new List<IComponent>()
+                            {
+                                new IconComponent()
+                                {
+                                    Size = "xs",
+                                    Url = "https://scdn.line-apps.com/n/channel_devcenter/img/fx/review_gold_star_28.png"
+                                },
+                                new IconComponent()
+                                {
+                                    Size = "xs",
+                                    Url = "https://scdn.line-apps.com/n/channel_devcenter/img/fx/review_gold_star_28.png"
+                                },
+                                new IconComponent()
+                                {
+                                    Size = "xs",
+                                    Url = "https://scdn.line-apps.com/n/channel_devcenter/img/fx/review_gold_star_28.png"
+                                },
+                                new IconComponent()
+                                {
+                                    Size = "xs",
+                                    Url = "https://scdn.line-apps.com/n/channel_devcenter/img/fx/review_gold_star_28.png"
+                                },
+                                new IconComponent()
+                                {
+                                    Size = "xs",
+                                    Url = "https://scdn.line-apps.com/n/channel_devcenter/img/fx/review_gray_star_28.png"
+                                },
+                                new TextComponent()
+                                {
+                                    Text = "4.0",
+                                    Size = "xs",
+                                    Color = "#8c8c8c",
+                                    Margin = "md",
+                                    Flex = 0
+                                }
+                            }
+                        },
+                        new BoxComponent()
+                        {
+                            Layout = BoxLayoutType.Vertical,
+                            Contents = new List<IComponent>()
+                            {
+                                new BoxComponent()
+                                {
+                                    Layout = BoxLayoutType.Baseline,
+                                    Spacing = "sm",
+                                    Contents = new List<IComponent>()
+                                    {
+                                        new TextComponent()
+                                        {
+                                            Text = "東京旅行",
+                                            Wrap = true,
+                                            Color = "#8c8c8c",
+                                            Size = "xs",
+                                            Flex = 5
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    },
+                    Spacing = "sm",
+                    PaddingAll = "13px"
+                }
+            },
+            new Bubble()
+            {
+                Size = BubbleSizeType.Micro,
+                Hero = new ImageComponent()
+                {
+                    Url = "https://scdn.line-apps.com/n/channel_devcenter/img/flexsnapshot/clip/clip11.jpg",
+                    Size = "full",
+                    AspectMode = AspectModeType.Cover,
+                    AspectRatio = "320:213"
+                },
+                Body = new BoxComponent()
+                {
+                    Layout = BoxLayoutType.Vertical,
+                    Contents = new List<IComponent>()
+                    {
+                        new TextComponent()
+                        {
+                            Text = "Brow&Cony's Restaurant",
+                            Weight = WeightType.Bold,
+                            Size = "sm",
+                            Wrap = true
+                        },
+                        new BoxComponent()
+                        {
+                            Layout = BoxLayoutType.Baseline,
+                            Contents = new List<IComponent>()
+                            {
+                                new IconComponent()
+                                {
+                                    Size = "xs",
+                                    Url = "https://scdn.line-apps.com/n/channel_devcenter/img/fx/review_gold_star_28.png"
+                                },
+                                new IconComponent()
+                                {
+                                    Size = "xs",
+                                    Url = "https://scdn.line-apps.com/n/channel_devcenter/img/fx/review_gold_star_28.png"
+                                },
+                                new IconComponent()
+                                {
+                                    Size = "xs",
+                                    Url = "https://scdn.line-apps.com/n/channel_devcenter/img/fx/review_gold_star_28.png"
+                                },
+                                new IconComponent()
+                                {
+                                    Size = "xs",
+                                    Url = "https://scdn.line-apps.com/n/channel_devcenter/img/fx/review_gold_star_28.png"
+                                },
+                                new IconComponent()
+                                {
+                                    Size = "xs",
+                                    Url = "https://scdn.line-apps.com/n/channel_devcenter/img/fx/review_gray_star_28.png"
+                                },
+                                new TextComponent()
+                                {
+                                    Text = "4.0",
+                                    Size = "sm",
+                                    Color = "#8c8c8c",
+                                    Margin = "md",
+                                    Flex = 0
+                                }
+                            }
+                        },
+                        new BoxComponent()
+                        {
+                            Layout = BoxLayoutType.Vertical,
+                            Contents = new List<IComponent>()
+                            {
+                                new BoxComponent()
+                                {
+                                    Layout = BoxLayoutType.Baseline,
+                                    Spacing = "sm",
+                                    Contents = new List<IComponent>()
+                                    {
+                                        new TextComponent()
+                                        {
+                                            Text = "東京旅行",
+                                            Wrap = true,
+                                            Color = "#8c8c8c",
+                                            Size = "xs",
+                                            Flex = 5
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    },
+                    Spacing = "sm",
+                    PaddingAll = "13px"
+                }
+            },
+            new Bubble()
+            {
+                Size = BubbleSizeType.Micro,
+                Hero = new ImageComponent()
+                {
+                    Url = "https://scdn.line-apps.com/n/channel_devcenter/img/flexsnapshot/clip/clip12.jpg",
+                    Size = "full",
+                    AspectMode = AspectModeType.Cover,
+                    AspectRatio = "320:213"
+                },
+                Body = new BoxComponent()
+                {
+                    Layout = BoxLayoutType.Vertical,
+                    Contents = new List<IComponent>()
+                    {
+                        new TextComponent()
+                        {
+                            Text = "Tata",
+                            Weight = WeightType.Bold,
+                            Size = "sm"
+                        },
+                        new BoxComponent()
+                        {
+                            Layout = BoxLayoutType.Baseline,
+                            Contents = new List<IComponent>()
+                            {
+                                new IconComponent()
+                                {
+                                    Size = "xs",
+                                    Url = "https://scdn.line-apps.com/n/channel_devcenter/img/fx/review_gold_star_28.png"
+                                },
+                                new IconComponent()
+                                {
+                                    Size = "xs",
+                                    Url = "https://scdn.line-apps.com/n/channel_devcenter/img/fx/review_gold_star_28.png"
+                                },
+                                new IconComponent()
+                                {
+                                    Size = "xs",
+                                    Url = "https://scdn.line-apps.com/n/channel_devcenter/img/fx/review_gold_star_28.png"
+                                },
+                                new IconComponent()
+                                {
+                                    Size = "xs",
+                                    Url = "https://scdn.line-apps.com/n/channel_devcenter/img/fx/review_gold_star_28.png"
+                                },
+                                new IconComponent()
+                                {
+                                    Size = "xs",
+                                    Url = "https://scdn.line-apps.com/n/channel_devcenter/img/fx/review_gold_star_28.png"
+                                },
+                                new IconComponent()
+                                {
+                                    Size = "xs",
+                                    Url = "https://scdn.line-apps.com/n/channel_devcenter/img/fx/review_gray_star_28.png"
+                                },
+                                new TextComponent()
+                                {
+                                    Text = "4.0",
+                                    Size = "sm",
+                                    Color = "#8c8c8c",
+                                    Margin = "md",
+                                    Flex = 0
+                                }
+                            }
+                        },
+                        new BoxComponent()
+                        {
+                            Layout = BoxLayoutType.Vertical,
+                            Contents = new List<IComponent>()
+                            {
+                                new BoxComponent()
+                                {
+                                    Layout = BoxLayoutType.Baseline,
+                                    Spacing = "sm",
+                                    Contents = new List<IComponent>()
+                                    {
+                                        new TextComponent()
+                                        {
+                                            Text = "東京旅行",
+                                            Wrap = true,
+                                            Color = "#8c8c8c",
+                                            Size = "xs",
+                                            Flex = 5
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    },
+                    Spacing = "sm",
+                    PaddingAll = "13px"
+                }
+            }
+        }
+    }
+};
+```
+
 ## Receipt
 ```csharp
 using Line.Message;
