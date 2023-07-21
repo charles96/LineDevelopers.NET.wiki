@@ -1,4 +1,4 @@
-# [FLEX MESSAGE SIMULATOR](https://developers.line.biz/flex-simulator/)
+# example
 ## Restaurant
 ```csharp
 var request = new FlexMessage()
@@ -876,6 +876,156 @@ var request = new FlexMessage()
                     PaddingAll = "13px"
                 }
             }
+        }
+    }
+};
+```
+## Real Estate
+```csharp
+var request = new FlexMessage()
+{
+    AltText = "flex real estate message",
+    Contents = new Bubble()
+    {
+        Header = new BoxComponent()
+        {
+            Layout = BoxLayoutType.Vertical,
+            Contents = new List<IComponent>()
+            {
+                new BoxComponent()
+                {
+                    Layout = BoxLayoutType.Horizontal,
+                    Contents = new List<IComponent>()
+                    {
+                        new ImageComponent()
+                        {
+                            Url = "https://scdn.line-apps.com/n/channel_devcenter/img/flexsnapshot/clip/clip4.jpg",
+                            Size = "full",
+                            AspectMode = AspectModeType.Cover,
+                            AspectRatio = "150:196",
+                            Gravity = VerticalDirectionType.Center,
+                            Flex = 1
+                        },
+                        new BoxComponent()
+                        {
+                            Layout = BoxLayoutType.Vertical,
+                            Contents = new List<IComponent>()
+                            {
+                                new ImageComponent()
+                                {
+                                    Url = "https://scdn.line-apps.com/n/channel_devcenter/img/flexsnapshot/clip/clip5.jpg",
+                                    Size = "full",
+                                    AspectMode = AspectModeType.Cover,
+                                    AspectRatio = "150:98",
+                                    Gravity = VerticalDirectionType.Center,
+                                },
+                                new ImageComponent()
+                                {
+                                    Url = "https://scdn.line-apps.com/n/channel_devcenter/img/flexsnapshot/clip/clip6.jpg",
+                                    Size = "full",
+                                    AspectMode = AspectModeType.Cover,
+                                    AspectRatio = "150:98",
+                                    Gravity = VerticalDirectionType.Center,
+                                }
+                            },
+                            Flex = 1
+                        },
+                        new BoxComponent()
+                        {
+                            Layout = BoxLayoutType.Horizontal,
+                            Contents = new List<IComponent>()
+                            {
+                                new TextComponent()
+                                {
+                                    Text = "NEW",
+                                    Size = "xs",
+                                    Color = "#ffffff",
+                                    Align = HorizontalDirectionType.Center,
+                                    Gravity = VerticalDirectionType.Center
+                                }
+                            },
+                            BackgroundColor = "#EC3D44",
+                            PaddingAll = "2px",
+                            PaddingStart = "4px",
+                            PaddingEnd = "4px",
+                            Flex = 0,
+                            Position = PositionType.Absolute,
+                            OffsetStart = "18px",
+                            OffsetTop = "18px",
+                            CornerRadius = "100px",
+                            Width = "48px",
+                            Height = "25px"
+                        }
+                    }
+                }
+            },
+            PaddingAll = "0px"
+        },
+        Body = new BoxComponent()
+        {
+            Layout = BoxLayoutType.Vertical,
+            Contents = new List<IComponent>()
+            {
+                new BoxComponent()
+                {
+                    Layout = BoxLayoutType.Vertical,
+                    Contents = new List<IComponent>()
+                    {
+                        new BoxComponent()
+                        {
+                            Layout = BoxLayoutType.Vertical,
+                            Contents = new List<IComponent>()
+                            {
+                                new TextComponent()
+                                {
+                                    Contents = { },
+                                    Size = "xl",
+                                    Wrap = true,
+                                    Text = "Cony Residence",
+                                    Color = "#ffffff",
+                                    Weight = WeightType.Bold
+                                },
+                                new TextComponent()
+                                {
+                                    Text = "3 Bedrooms, 35,000",
+                                    Color = "#ffffffcc",
+                                    Size = "sm"
+                                }
+                            },
+                            Spacing = "sm"
+                        },
+                        new BoxComponent()
+                        {
+                            Layout = BoxLayoutType.Vertical,
+                            Contents = new List<IComponent>()
+                            {
+                                new BoxComponent()
+                                {
+                                    Layout = BoxLayoutType.Vertical,
+                                    Contents = new List<IComponent>()
+                                    {
+                                        new TextComponent()
+                                        {
+                                            Contents = { },
+                                            Size = "sm",
+                                            Wrap = true,
+                                            Margin = "lg",
+                                            Color = "#ffffffde",
+                                            Text = "Private Pool, Delivery box, Floor heating, Private Cinema"
+                                        }
+                                    }
+                                }
+                            },
+                            PaddingAll = "13px",
+                            BackgroundColor = "#ffffff1A",
+                            CornerRadius = "2px",
+                            Margin = "xl"
+                        }
+                    }
+                }
+            },
+            PaddingAll = "20px",
+            BackgroundColor = "#464F69"
         }
     }
 };
