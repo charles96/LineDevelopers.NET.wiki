@@ -165,3 +165,238 @@ var request = new FlexMessage()
     },
 };
 ```
+## Receipt
+```csharp
+using Line.Message;
+
+var request = new FlexMessage()
+{
+    AltText = "flex receipt test",
+    Contents = new Bubble()
+    {
+        Body = new BoxComponent()
+        {
+            Layout = BoxLayoutType.Vertical,
+            Contents = new List<IComponent>()
+            {
+                new TextComponent()
+                {
+                    Text = "RECEIPT",
+                    Weight = WeightType.Bold,
+                    Color = "#1DB446",
+                    Size = "sm"
+                },
+                new TextComponent()
+                {
+                    Text = "Brown Store",
+                    Weight = WeightType.Bold,
+                    Size = "xxl",
+                    Margin = "md"
+                },
+                new TextComponent()
+                {
+                    Text = "Miraina Tower, 4-1-6 Shinjuku, Tokyo",
+                    Size = "xs",
+                    Color = "#aaaaaa",
+                    Wrap = true
+                },
+                new SeparatorComponent()
+                {
+                    Margin = "xxl"
+                },
+                new BoxComponent()
+                {
+                    Layout = BoxLayoutType.Vertical,
+                    Margin = "xxl",
+                    Spacing = "sm",
+                    Contents = new List<IComponent>()
+                    {
+                        new BoxComponent()
+                        {
+                            Layout = BoxLayoutType.Horizontal,
+                            Contents = new List<IComponent>()
+                            {
+                                new TextComponent()
+                                {
+                                    Text = "Energy Drink",
+                                    Size = "sm",
+                                    Color = "#555555",
+                                    Flex = 0
+                                },
+                                new TextComponent()
+                                {
+                                    Text = "$2.99",
+                                    Size = "sm",
+                                    Color = "#111111",
+                                    Align = HorizontalDirectionType.End
+                                }
+                            }
+                        },
+                        new BoxComponent()
+                        {
+                            Layout = BoxLayoutType.Horizontal,
+                            Contents = new List<IComponent>()
+                            {
+                                new TextComponent()
+                                {
+                                    Text = "Chewing Gum",
+                                    Size = "sm",
+                                    Color = "#555555",
+                                    Flex = 0
+                                },
+                                new TextComponent()
+                                {
+                                    Text = "$0.99",
+                                    Size = "sm",
+                                    Color = "#111111",
+                                    Align = HorizontalDirectionType.End
+                                }
+                            }
+                        },
+                        new BoxComponent()
+                        {
+                            Layout = BoxLayoutType.Horizontal,
+                            Contents = new List<IComponent>()
+                            {
+                                new TextComponent()
+                                {
+                                    Text = "Bottled Water",
+                                    Size = "sm",
+                                    Color = "#555555",
+                                    Flex = 0
+                                },
+                                new TextComponent()
+                                {
+                                    Text = "$3.33",
+                                    Size = "sm",
+                                    Color = "#111111",
+                                    Align = HorizontalDirectionType.End
+                                }
+                            }
+                        },
+                        new SeparatorComponent()
+                        {
+                            Margin = "xxl"
+                        },
+                        new BoxComponent()
+                        {
+                            Layout = BoxLayoutType.Horizontal,
+                            Margin = "xxl",
+                            Contents = new List<IComponent>()
+                            {
+                                new TextComponent()
+                                {
+                                    Text = "ITEMS",
+                                    Size = "sm",
+                                    Color = "#555555"
+                                },
+                                new TextComponent()
+                                {
+                                    Text = "3",
+                                    Size = "sm",
+                                    Color = "#111111",
+                                    Align = HorizontalDirectionType.End
+                                }
+                            }
+                        },
+                        new BoxComponent()
+                        {
+                            Layout = BoxLayoutType.Horizontal,
+                            Contents = new List<IComponent>()
+                            {
+                                new TextComponent()
+                                {
+                                    Text = "TOTAL",
+                                    Size = "sm",
+                                    Color = "#555555"
+                                },
+                                new TextComponent()
+                                {
+                                    Text = "$7.31",
+                                    Size = "sm",
+                                    Color = "#111111",
+                                    Align = HorizontalDirectionType.End
+                                }
+                            }
+                        },
+                        new BoxComponent()
+                        {
+                            Layout = BoxLayoutType.Horizontal,
+                            Contents = new List<IComponent>()
+                            {
+                                new TextComponent()
+                                {
+                                    Text = "CASH",
+                                    Size = "sm",
+                                    Color = "#555555"
+                                },
+                                new TextComponent()
+                                {
+                                    Text = "$8.0",
+                                    Size = "sm",
+                                    Color = "#111111",
+                                    Align = HorizontalDirectionType.End
+                                }
+                            }
+                        },
+                        new BoxComponent()
+                        {
+                            Layout = BoxLayoutType.Horizontal,
+                            Contents = new List<IComponent>()
+                            {
+                                new TextComponent()
+                                {
+                                    Text = "CHANGE",
+                                    Size = "sm",
+                                    Color = "#555555"
+                                },
+                                new TextComponent()
+                                {
+                                    Text = "$0.69",
+                                    Size = "sm",
+                                    Color = "#111111",
+                                    Align = HorizontalDirectionType.End
+                                }
+                            }
+                        }
+                    }
+                },
+                new SeparatorComponent()
+                {
+                    Margin = "xxl"
+                },
+                new BoxComponent()
+                {
+                    Layout = BoxLayoutType.Horizontal,
+                    Margin = "md",
+                    Contents = new List<IComponent>()
+                    {
+                        new TextComponent()
+                        {
+                            Text = "PAYMENT ID",
+                            Size = "xs",
+                            Color = "#aaaaaa",
+                            Flex = 0
+                        },
+                        new TextComponent()
+                        {
+                            Text = "#743289384279",
+                            Color = "#aaaaaa",
+                            Size = "xs",
+                            Align = HorizontalDirectionType.End
+                        }
+                    }
+                }
+            }
+        },
+        Styles = new BubbleStyle()
+        {
+            Footer = new BlockStyle()
+            {
+                Separator = true
+            }
+        }
+    }
+};
+```
+
