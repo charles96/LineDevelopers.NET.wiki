@@ -195,4 +195,56 @@ IMessage message = new LocationMessage()
 ```
 * implement
 ```csharp
+IMessage message = new ImageMapMessage()
+{
+    BaseUrl = "https://example.com/bot/images/rm001",
+    AltText = "This is an imagemap",
+    BaseSize = new ImageMapBaseSize()
+    { 
+        Width = 1040,
+        Height = 1040
+    },
+    Video = new ImageMapVideo()
+    { 
+        OriginalContentUrl = "https://example.com/video.mp4",
+        PreviewImageUrl = "https://example.com/video_preview.jpg",
+        Area = new ImageMapVideoArea()
+        { 
+            X = 0,
+            Y = 0,
+            Width = 1040,
+            Height = 585
+        },
+        ExternalLink = new ImageMapExternalLink()
+        { 
+            LinkUri = "https://example.com/see_more.html",
+            Label = "See More"
+        }
+    },
+    Actions = new List<IImageMapAction>()
+    { 
+        new ImageMapUriAction()
+        { 
+            LinkUri = "https://example.com/",
+            Area = new ImageMapArea()
+            { 
+                X = 0,
+                Y = 586,
+                Width = 520,
+                Height = 454
+            }
+        },
+        new ImageMapMessageAction()
+        {
+            Text = "Hello",
+            Area = new ImageMapArea()
+            {
+                X = 0,
+                Y = 586,
+                Width = 520,
+                Height = 454
+            }
+        }    
+    }
+};
 ```
