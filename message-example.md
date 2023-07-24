@@ -290,4 +290,40 @@ IMessage message = new ImageMapMessage()
 ```
 * implement
 ```csharp
+IMessage message = new TemplateMessage()
+{
+    AltText = "This is a buttons template",
+    Template = new ButtonTemplate()
+    { 
+        ThumbnailImageUrl = "https://example.com/bot/images/image.jpg",
+        ImageAspectRatio = "rectangle",
+        ImageSize = "cover",
+        ImageBackgroundColor = "#FFFFFF",
+        Title = "Menu",
+        Text = "Please select",
+        DefaultAction = new UriAction()
+        { 
+            Label = "View detail",
+            Uri = "http://example.com/page/123"
+        },
+        Actions = new List<IAction>()
+        { 
+            new PostBackAction()
+            { 
+                Label = "Buy",
+                Data = "action=buy&itemid=123"
+            },
+            new PostBackAction()
+            {
+                Label = "Add to cart",
+                Data = "action=add&itemid=123"
+            },
+            new UriAction()
+            {
+              Label = "View detail",
+              Uri = "http://example.com/page/123"
+            }
+        }
+    }
+};
 ```
