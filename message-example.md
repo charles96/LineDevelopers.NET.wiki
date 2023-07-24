@@ -448,4 +448,79 @@ IMessage message = new TemplateMessage()
   }
 }
 ```
+* implement
+```csharp
+IMessage message = new TemplateMessage()
+{
+    AltText = "this is a carousel template",
+    Template = new CarouselTemplate()
+    { 
+        Columns = new List<CarouselColumnObject>()
+        { 
+            new CarouselColumnObject()
+            {
+                ThumbnailImageUrl = "https://example.com/bot/images/item1.jpg",
+                ImageBackgroundColor =  "#FFFFFF",
+                Title = "this is menu",
+                Text = "description",
+                DefaultAction = new UriAction()
+                { 
+                    Label = "View detail",
+                    Uri = "http://example.com/page/123"
+                },
+                Actions = new List<IAction>()
+                { 
+                    new PostBackAction()
+                    { 
+                        Label = "Buy",
+                        Data = "action=buy&itemid=111"
+                    },
+                    new PostBackAction()
+                    {
+                        Label = "Add to cart",
+                        Data = "action=add&itemid=111"
+                    },
+                    new UriAction()
+                    {
+                        Label = "View detail",
+                        Uri = "http://example.com/page/111"
+                    }
+                }
+            },
+            new CarouselColumnObject()
+            {
+                ThumbnailImageUrl = "https://example.com/bot/images/item2.jpg",
+                ImageBackgroundColor = "#000000",
+                Title = "this is menu",
+                Text = "description",
+                DefaultAction = new UriAction()
+                {
+                    Label = "View detail",
+                    Uri = "http://example.com/page/222"
+                },
+                Actions = new List<IAction>()
+                {
+                    new PostBackAction()
+                    {
+                        Label = "Buy",
+                        Data = "action=buy&itemid=222"
+                    },
+                    new PostBackAction()
+                    {
+                        Label = "Add to cart",
+                        Data = "action=add&itemid=222"
+                    },
+                    new UriAction()
+                    {
+                        Label = "View detail",
+                        Uri = "http://example.com/page/222"
+                    }
+                }
+            }
+        },
+        ImageAspectRatio = "rectangle",
+        ImageSize = "cover"
+    }
+};
+```
 
