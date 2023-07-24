@@ -121,7 +121,7 @@ IAction action4 = new UriAction()
 ```
 * implement
 ```csharp
-IAction action1 = new DateTimePickerAction()
+IAction action = new DateTimePickerAction()
 {
     Label = "Select date",
     Data = "storeId=12345",
