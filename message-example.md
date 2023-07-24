@@ -601,3 +601,4 @@ IMessage message = new TemplateMessage()
 };
 ```
 # [Flex Message](https://developers.line.biz/en/reference/messaging-api/#flex-message)
+* [check it out](https://github.com/charles96/LineDevelopers.NET/wiki/flex-message-simulator-example)
