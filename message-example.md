@@ -562,5 +562,41 @@ IMessage message = new TemplateMessage()
 ```
 * implement
 ```csharp
-
+IMessage message = new TemplateMessage()
+{
+    AltText = "this is a image carousel template",
+    Template = new ImageCarouselTemplate()
+    { 
+        Columns = new List<ImageCarouselColumnObject>()
+        {
+            new ImageCarouselColumnObject()
+            { 
+                ImageUrl = "https://example.com/bot/images/item1.jpg",
+                Action = new PostBackAction()
+                { 
+                    Label = "Buy",
+                    Data = "action=buy&itemid=111"
+                }
+            },
+            new ImageCarouselColumnObject()
+            {
+                ImageUrl = "https://example.com/bot/images/item2.jpg",
+                Action = new MessageAction()
+                {
+                    Label = "Yes",
+                    Text = "yes"
+                }
+            },
+            new ImageCarouselColumnObject()
+            {
+                ImageUrl = "https://example.com/bot/images/item3.jpg",
+                Action = new UriAction()
+                {
+                    Label = "View detail",
+                    Uri = "http://example.com/page/222"
+                }
+            }
+        }
+    }
+};
 ```
