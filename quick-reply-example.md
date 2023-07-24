@@ -74,12 +74,14 @@ IAction action = new MessageAction()
 ```
 * implement
 ```csharp
+// Example of opening a specified URL in LINE's in-app browser
 IAction action1 = new UriAction()
 {
     Label = "Menu",
     Uri = "https://example.com/menu"
 };
 
+// Example of opening different URLs for smartphone and desktop versions of LINE
 IAction action2 = new UriAction()
 {
     Label = "View details",
@@ -90,12 +92,14 @@ IAction action2 = new UriAction()
     }
 };
 
+// Example of opening a call app by specifying a phone number
 IAction action3 = new UriAction()
 {
     Label = "Phone order",
     Uri = "tel:09001234567"
 };
 
+// Example of sharing LINE Official Account through LINE URL scheme
 IAction action4 = new UriAction()
 {
     Label = "Recommend to friends",
