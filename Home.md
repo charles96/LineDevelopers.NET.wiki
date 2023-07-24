@@ -1,3 +1,3 @@
 # Message
-* [Message](https://github.com/charles96/LineDevelopers.NET/wiki/message-example)
-* [Quick Reply](https://github.com/charles96/LineDevelopers.NET/wiki/quick-reply-example)
+* [message example](https://github.com/charles96/LineDevelopers.NET/wiki/message-example)
+* [quick reply example](https://github.com/charles96/LineDevelopers.NET/wiki/quick-reply-example)
