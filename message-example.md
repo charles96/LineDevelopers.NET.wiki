@@ -27,11 +27,13 @@
 ```
 * implement
 ```csharp
+// Text message example
 IMessage message1 = new TextMessage()
 {
     Text = "Hello, World",
 };
 
+// Text message example with LINE emoji
 IMessage message2 = new TextMessage()
 {
     Text = "$ LINE emoji $",
