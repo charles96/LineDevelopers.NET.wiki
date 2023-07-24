@@ -127,3 +127,66 @@ IAction action1 = new DateTimePickerAction()
     Min = "2017-12-25t00:00"
 };
 ```
+# [Camera action](https://developers.line.biz/en/reference/messaging-api/#camera-action)
+* example
+```json
+{
+  "type": "camera",
+  "label": "Camera"
+}
+```
+* implement
+```csharp
+IAction action = new CameraAction()
+{
+    Label = "Camera"
+};
+```
+# [Camera roll action](https://developers.line.biz/en/reference/messaging-api/#camera-roll-action)
+* example
+```json
+{
+  "type": "cameraRoll",
+  "label": "Camera roll"
+}
+```
+* implement
+```csharp
+IAction action = new CameraRollAction()
+{
+    Label = "Camera roll"
+};
+```
+# [Location action](https://developers.line.biz/en/reference/messaging-api/#location-action)
+* example
+```json
+{
+  "type": "location",
+  "label": "Location"
+}
+```
+* implement
+```csharp
+IAction action = new LocationAction()
+{
+    Label = "Location"
+};
+```
+
+# [Rich menu switch action](https://developers.line.biz/en/reference/messaging-api/#richmenu-switch-action)
+* example
+```json
+{
+  "type": "richmenuswitch",
+  "richMenuAliasId": "richmenu-alias-b",
+  "data": "richmenu-changed-to-b"
+}
+```
+* implement
+```csharp
+IAction action = new RichMenuSwitchAction()
+{
+    RichMenuAliasId = "richmenu-alias-b",
+    Data = "richmenu-changed-to-b"
+};
+```
