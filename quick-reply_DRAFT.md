@@ -10,7 +10,7 @@
     "fillInText": "---\nName: \nPhone: \nBirthday: \n---"
   }
   ```
-  * implementation
+  * implement
   ```csharp
   IAction action = new PostBackAction()
   {
@@ -30,7 +30,7 @@
   "text": "Yes"
 }
 ```
-* 
+* implement
 ```csharp
 IAction action = new MessageAction()
 {
@@ -72,7 +72,7 @@ IAction action = new MessageAction()
     "uri": "https://line.me/R/nv/recommendOA/%40linedevelopers"
 }
 ```
-* 
+* implement
 ```csharp
 IAction action1 = new UriAction()
 {
@@ -100,5 +100,30 @@ IAction action4 = new UriAction()
 {
     Label = "Recommend to friends",
     Uri = "https://line.me/R/nv/recommendOA/%40linedevelopers"
+};
+```
+# [Datetime picker action](https://developers.line.biz/en/reference/messaging-api/#datetime-picker-action)
+* example
+```json
+{
+  "type": "datetimepicker",
+  "label": "Select date",
+  "data": "storeId=12345",
+  "mode": "datetime",
+  "initial": "2017-12-25t00:00",
+  "max": "2018-01-24t23:59",
+  "min": "2017-12-25t00:00"
+}
+```
+* implement
+```csharp
+IAction action1 = new DateTimePickerAction()
+{
+    Label = "Select date",
+    Data = "storeId=12345",
+    Mode = ActionModeType.Datetime,
+    Initial = "2017-12-25t00:00",
+    Max = "2018-01-24t23:59",
+    Min = "2017-12-25t00:00"
 };
 ```
