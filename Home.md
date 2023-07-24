@@ -1,5 +1,5 @@
 # Message
-LINE message API has been offered variant message types and you can develop it through LineDevelopers.NET.
+LINE message API has been offered variant message types and you can develop it through LineDevelopers.NET.  
 please refer to the below docs.
 
 * [message example](https://github.com/charles96/LineDevelopers.NET/wiki/message-example)
