@@ -52,3 +52,38 @@ IMessage message2 = new TextMessage()
     }
 };
 ```
+
+# [Sticker message](https://developers.line.biz/en/reference/messaging-api/#sticker-message)
+* example
+```json
+{
+  "type": "sticker",
+  "packageId": "446",
+  "stickerId": "1988"
+}
+```
+* implement
+```csharp
+IMessage message = new StickerMessage()
+{
+    PackageId = "446",
+    StickerId = "1988"
+};
+```
+# [Image message](https://developers.line.biz/en/reference/messaging-api/#image-message)
+* example
+```json
+{
+  "type": "image",
+  "originalContentUrl": "https://example.com/original.jpg",
+  "previewImageUrl": "https://example.com/preview.jpg"
+}
+```
+* implement
+```csharp
+IMessage message = new ImageMessage()
+{
+    OriginalContentUrl = "https://example.com/original.jpg",
+    PreviewImageUrl = "https://example.com/preview.jpg"
+};
+```
