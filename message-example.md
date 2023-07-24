@@ -87,3 +87,112 @@ IMessage message = new ImageMessage()
     PreviewImageUrl = "https://example.com/preview.jpg"
 };
 ```
+# [Video message](https://developers.line.biz/en/reference/messaging-api/#video-message)
+* example
+```json
+{
+  "type": "video",
+  "originalContentUrl": "https://example.com/original.mp4",
+  "previewImageUrl": "https://example.com/preview.jpg",
+  "trackingId": "track-id"
+}
+```
+* implement
+```csharp
+IMessage message = new VideoMessage()
+{
+    OriginalContentUrl = "https://example.com/original.mp4",
+    PreviewImageUrl = "https://example.com/preview.jpg",
+    TrackingId = "track-id"
+};
+```
+# [Audio Message](https://developers.line.biz/en/reference/messaging-api/#audio-message)
+* example
+```json
+{
+  "type": "audio",
+  "originalContentUrl": "https://example.com/original.m4a",
+  "duration": 60000
+}
+```
+* implement
+```csharp
+IMessage message = new AudioMessage()
+{
+    OriginalContentUrl = "https://example.com/original.m4a",
+    Duration = 60000
+};
+```
+# [Location message](https://developers.line.biz/en/reference/messaging-api/#location-message)
+* example
+```json
+{
+  "type": "location",
+  "title": "my location",
+  "address": "1-6-1 Yotsuya, Shinjuku-ku, Tokyo, 160-0004, Japan",
+  "latitude": 35.687574,
+  "longitude": 139.72922
+}
+```
+* implement
+```csharp
+IMessage message = new LocationMessage()
+{
+    Title = "my location",
+    Address = "1-6-1 Yotsuya, Shinjuku-ku, Tokyo, 160-0004, Japan",
+    Latitude = 35.687574m,
+    Longitude = 139.72922m
+};
+```
+# [Imagemap message](https://developers.line.biz/en/reference/messaging-api/#imagemap-message)
+* example
+```json
+{
+  "type": "imagemap",
+  "baseUrl": "https://example.com/bot/images/rm001",
+  "altText": "This is an imagemap",
+  "baseSize": {
+    "width": 1040,
+    "height": 1040
+  },
+  "video": {
+    "originalContentUrl": "https://example.com/video.mp4",
+    "previewImageUrl": "https://example.com/video_preview.jpg",
+    "area": {
+      "x": 0,
+      "y": 0,
+      "width": 1040,
+      "height": 585
+    },
+    "externalLink": {
+      "linkUri": "https://example.com/see_more.html",
+      "label": "See More"
+    }
+  },
+  "actions": [
+    {
+      "type": "uri",
+      "linkUri": "https://example.com/",
+      "area": {
+        "x": 0,
+        "y": 586,
+        "width": 520,
+        "height": 454
+      }
+    },
+    {
+      "type": "message",
+      "text": "Hello",
+      "area": {
+        "x": 520,
+        "y": 586,
+        "width": 520,
+        "height": 454
+      }
+    }
+  ]
+}
+```
+* implement
+```csharp
+```
