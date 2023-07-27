@@ -16,7 +16,7 @@ using (var client = new LineMessagingClient("your channelacesstoken"))
 ```
 
 # how to get value of response header
-offer LineDevelopers v1.1.10 higher
+offer LineDevelopers v1.1.10 or higher
 ```csharp
 using (var client = new LineMessagingClient("your channelaccesstoken"))
 {
