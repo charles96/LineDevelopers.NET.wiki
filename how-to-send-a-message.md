@@ -10,7 +10,9 @@ using (var client = new LineMessagingClient("your channelacesstoken"))
 ```csharp
 using (var client = new LineMessagingClient("your channelacesstoken"))
 {
-    await client.Message.SendPushMessageAsync("user id", new TextMessage("hello world"), 
+    await client.Message.SendPushMessageAsync(
+        "user id", 
+        new TextMessage("hello world"), 
         xLineRetryKey: Guid.NewGuid().ToString());
 }
 ```
@@ -20,7 +22,9 @@ offer LineDevelopers v1.1.10 or higher
 ```csharp
 using (var client = new LineMessagingClient("your channelaccesstoken"))
 {
-    await client.Message.SendPushMessageAsync("user id", new TextMessage("hello world"),
+    await client.Message.SendPushMessageAsync(
+        "user id", 
+        new TextMessage("hello world"),
         xLineRetryKey: Guid.NewGuid().ToString(), 
         getResponseHeaders: (o) =>
         {
