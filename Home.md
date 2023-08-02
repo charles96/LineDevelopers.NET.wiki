@@ -8,4 +8,4 @@ Please refer to the below docs.
 * [how to send a message](https://github.com/charles96/LineDevelopers.NET/wiki/how-to-send-a-message)
 
 # Webhook
-* [quick start]()
+* [quick start](https://github.com/charles96/LineDevelopers.NET/wiki/webhook-quick-start)
